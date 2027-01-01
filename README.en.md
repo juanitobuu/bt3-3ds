@@ -3,6 +3,8 @@
 **Unofficial** native port of *Dragon Ball Z: Budokai Tenkaichi 3* (PS2, USA) for the **New Nintendo 3DS**. The full documentation is
 in [Spanish](README.md); this is a summary.
 
+**3DS port made by [JuanitoBuu](https://github.com/juanitobuu).**
+
 > **The game is not included.** You need the files of your own legally obtained copy. Read the [legal notice](NOTICE.md)
 > (Spanish) before sharing anything.
 
@@ -22,6 +24,6 @@ writes to `salida/`:
 python construir.py --tools <folder with makerom and bannertool>
 ```
 
-**Legal:** our own code is [AGPL-3.0](LICENSE). The compiled program also contains code that comes from the decompilation of the
+**Legal:** the port's own code, © 2026-2027 [JuanitoBuu](https://github.com/juanitobuu), is [AGPL-3.0](LICENSE). The compiled program also contains code that comes from the decompilation of the
 game. That code belongs to the game's rights holders and is not ours to license. This project is not affiliated with or
 endorsed by any of them, and it is free of charge. Rights holders may open an issue to have something removed.

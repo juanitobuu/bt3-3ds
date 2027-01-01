@@ -1,5 +1,7 @@
 # Aviso legal y créditos
 
+**Autor del port para Nintendo 3DS:** [JuanitoBuu](https://github.com/juanitobuu).
+
 **Proyecto no oficial**, hecho por aficionados para estudio, conservación e interoperabilidad. No tiene relación con Bandai Namco,
 Spike, Shueisha, Toei Animation, Sony ni Nintendo, ni cuenta con su aprobación. *Dragon Ball* y los demás nombres son de sus
 dueños y aquí solo se usan para decir con qué juego funciona. Es gratis: sin ventas, anuncios ni donaciones.
@@ -28,7 +30,7 @@ Si eres titular de derechos y quieres que se retire algo, abre una incidencia en
 
 ## Licencias
 
-El código propio deriva de la capa `port/` de los proyectos de abajo y se publica con la misma licencia, la
+El código propio, © 2026-2027 JuanitoBuu, deriva de la capa `port/` de los proyectos de abajo y se publica con la misma licencia, la
 [GNU Affero General Public License, versión 3](LICENSE) (AGPL-3.0-only). Las partes de aquella capa que se publicaron antes con
 licencia MIT conservan su aviso: [LICENSE-MIT](LICENSE-MIT).
 

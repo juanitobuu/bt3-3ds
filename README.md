@@ -4,7 +4,7 @@ Port **no oficial** de *Dragon Ball Z: Budokai Tenkaichi 3* (PS2, versión USA) 
 no un emulador: el código del juego se compila para el procesador de la consola, y la imagen y el sonido de la PS2 se han
 reescrito para sus chips.
 
-*[English summary](README.en.md)*
+**Port para 3DS hecho por [JuanitoBuu](https://github.com/juanitobuu).** · *[English summary](README.en.md)*
 
 > **No incluye el juego.** Necesitas los archivos de tu propia copia legal. Lee el [aviso legal](NOTICE.md) antes de
 > compartir nada.
@@ -83,7 +83,7 @@ El detalle está en la [documentación técnica](port/3ds/README.md), y la evolu
 
 ## Licencia y créditos
 
-Código propio: [AGPL-3.0](LICENSE). Parte del trabajo de [dfdx047](https://github.com/dfdx047/Tenkaichi3DecompAndroid),
+Port para Nintendo 3DS: **[JuanitoBuu](https://github.com/juanitobuu)**, © 2026-2027, con licencia [AGPL-3.0](LICENSE). Parte del trabajo de [dfdx047](https://github.com/dfdx047/Tenkaichi3DecompAndroid),
 [z3xox](https://github.com/z3xox/Tenkaichi3Decomp) y la descompilación del juego; el sonido usa
 [OpenDSP](https://github.com/Cellenseres/OpenDSP). El port se ha desarrollado con ayuda de Claude Code y se ha probado en una consola
 real. Todos los créditos y lo que la licencia **no** cubre: [NOTICE.md](NOTICE.md).
