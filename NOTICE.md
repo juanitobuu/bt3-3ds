@@ -12,6 +12,7 @@ dueños y aquí solo se usan para decir con qué juego funciona. Es gratis: sin 
 |---|---|
 | Código propio (`port/3ds/`, `construir.py`) | Sí. Licencia AGPL-3.0 |
 | Banner, icono y pantalla inferior | Sí. Hechos para este proyecto, sin imágenes del juego |
+| Cuatro capturas del port en marcha (`docs/capturas/`) | Sí, solo para mostrar cómo se ve. Lo que aparece en ellas es de los titulares del juego: **la licencia del repositorio no las cubre** |
 | Código del juego | **No.** `construir.py` lo descarga del proyecto del que parte este port |
 | Datos del disco (modelos, texturas, voces, música, vídeos) | **No**, ni se explica cómo conseguirlos |
 | Herramientas, claves o archivos de Nintendo | **No** |

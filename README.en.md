@@ -8,6 +8,12 @@ in [Spanish](README.md); this is a summary.
 > **The game is not included.** You need the files of your own legally obtained copy. Read the [legal notice](NOTICE.md)
 > (Spanish) before sharing anything.
 
+| ![Fight in the city](docs/capturas/ciudad.png) | ![Fight on Namek](docs/capturas/namek.png) |
+|---|---|
+| ![Ki blasts at the tournament](docs/capturas/torneo.png) | ![Aura while charging ki](docs/capturas/aura.png) |
+
+*The port's top screen at its real size (400 × 240), captured in the Citra emulator. The game's images belong to their owners.*
+
 **Works:** menus, game modes, fights, music, voices, effects, saving, touch screen controls, 30 or 60 frames per second.
 **Missing:** movies, glow/blur/haze, online play, mods. Old 3DS and 2DS are not supported.
 

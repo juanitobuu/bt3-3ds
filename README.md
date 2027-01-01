@@ -9,11 +9,18 @@ reescrito para sus chips.
 > **No incluye el juego.** Necesitas los archivos de tu propia copia legal. Lee el [aviso legal](NOTICE.md) antes de
 > compartir nada.
 
+| ![Combate en la ciudad](docs/capturas/ciudad.png) | ![Combate en Namek](docs/capturas/namek.png) |
+|---|---|
+| ![Ráfaga de ki en el torneo](docs/capturas/torneo.png) | ![Aura al cargar ki](docs/capturas/aura.png) |
+
+*La pantalla superior del port, a su tamaño real (400 × 240), capturada en el emulador Citra. Las imágenes del juego son de sus
+dueños: ver el [aviso legal](NOTICE.md).*
+
 | Combate | Menús |
 |---|---|
 | ![Pantalla inferior en combate](port/3ds/art/fight.png) | ![Pantalla inferior en los menús](port/3ds/art/menu.png) |
 
-*La pantalla inferior del port, con los controles. Aquí no se ponen imágenes del juego a propósito.*
+*La pantalla inferior, con los controles.*
 
 ## Estado
 
