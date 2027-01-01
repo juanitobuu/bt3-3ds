@@ -1,0 +1,17 @@
+; Primitives the game transforms itself: v0 clip position, v1 colour (bytes), v2 texture coordinates.
+; Uniforms, the same in every program (video.c finds them by name).
+; rowsA / rowsB: a vertex's position through bone A / bone B straight to the 3DS's clip space (worked out once per
+; model piece on the processor, with full precision), as rows for dp4.
+.fvec pal[90]             ; [0..3] rowsA, [4..7] rowsB, [8] lightA, [9] lightB; the rest is the kept models' (kfighter)
+; lightA, lightB: xyz: normal -> texture coordinate through each bone, w: the constant part
+.fvec colmul, coladd      ; colour = vertex colour * colmul + coladd
+.constf k(0.0, 1.0, 0.5, -1.0)
+.out outpos position
+.out outtc texcoord0
+.out outclr color
+.proc main
+	mov outpos, v0
+	mul outclr, colmul, v1
+	mov outtc, v2
+	end
+.end

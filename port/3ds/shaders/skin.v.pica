@@ -1,0 +1,28 @@
+; VU1 programs 0 (texture layer), 1 (first layer), 2a, 2b: skinned, one colour for the piece.
+; Uniforms, the same in every program (video.c finds them by name).
+; rowsA / rowsB: a vertex's position through bone A / bone B straight to the 3DS's clip space (worked out once per
+; model piece on the processor, with full precision), as rows for dp4.
+.fvec pal[90]             ; [0..3] rowsA, [4..7] rowsB, [8] lightA, [9] lightB; the rest is the kept models' (kfighter)
+; lightA, lightB: xyz: normal -> texture coordinate through each bone, w: the constant part
+.fvec colmul, coladd      ; colour = vertex colour * colmul + coladd
+.constf k(0.0, 1.0, 0.5, -1.0)
+.out outpos position
+.out outtc texcoord0
+.out outclr color
+.proc main
+	mov r0, v0
+	mov r0.w, k.yyyy
+	dp4 r1.x, pal[0], r0
+	dp4 r1.y, pal[1], r0
+	dp4 r1.z, pal[2], r0
+	dp4 r1.w, pal[3], r0
+	dp4 r2.x, pal[4], r0
+	dp4 r2.y, pal[5], r0
+	dp4 r2.z, pal[6], r0
+	dp4 r2.w, pal[7], r0
+	add r1, r1, -r2
+	mad outpos, v0.wwww, r1, r2
+	mov outclr, coladd
+	mov outtc, v2
+	end
+.end

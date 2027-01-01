@@ -1,0 +1,36 @@
+; As shine.v.pica.
+; The kept models of a fighter (video.c): the vertices of up to nine pieces in one draw, each with its place in pal, ten rows
+; for a piece: its two bones as rowsA and rowsB of the other programs, then lightA and lightB.
+.fvec pal[90]
+.fvec colmul, coladd
+.constf k(0.0, 1.0, 0.000030518509, 0.0)
+.in pos v0               ; x y z
+.in nrm v1               ; the normal and the weight of the first bone, of 32767
+.in uv v2
+.in slot v3
+.out outpos position
+.out outtc texcoord0
+.out outclr color
+.proc main
+	mova a0.x, slot.x
+	mov r0, k.yyyy
+	mov r0.xyz, pos.xyzz
+	mul r3, k.zzzz, nrm
+	dp4 r1.x, pal[a0.x], r0
+	dp4 r1.y, pal[a0.x+1], r0
+	dp4 r1.z, pal[a0.x+2], r0
+	dp4 r1.w, pal[a0.x+3], r0
+	dp4 r2.x, pal[a0.x+4], r0
+	dp4 r2.y, pal[a0.x+5], r0
+	dp4 r2.z, pal[a0.x+6], r0
+	dp4 r2.w, pal[a0.x+7], r0
+	add r1, r1, -r2
+	mad outpos, r3.wwww, r1, r2
+	mov r3.w, k.yyyy
+	dp4 r4.x, pal[a0.x+8], r3
+	dp4 r4.y, pal[a0.x+9], r3
+	mov r4.zw, k.xyxy
+	mov outtc, r4
+	mov outclr, coladd
+	end
+.end

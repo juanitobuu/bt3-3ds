@@ -1,0 +1,16 @@
+# What construir.py makes and downloads
+/trabajo/
+/salida/
+__pycache__/
+# Never part of the repository: the game, and sounds that are not ours
+*.iso
+*.chd
+*.cia
+*.3dsx
+*.AFS
+*.PSS
+SLUS_*
+/BIN/
+/DATA/
+port/3ds/art/banner.wav
+dspfirm.cdc
